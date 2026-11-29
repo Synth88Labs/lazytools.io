@@ -537,11 +537,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -667,11 +667,11 @@
       "category": "seo",
       "check": "Meta description (70–160 chars)",
       "severity": "high",
-      "detail": "164 chars",
-      "fixType": "auto:trim-meta-description",
+      "detail": "0 chars",
+      "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -700,11 +700,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -793,11 +793,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -923,11 +923,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -1016,11 +1016,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -1146,11 +1146,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -1239,11 +1239,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -1332,11 +1332,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -1425,11 +1425,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -1518,11 +1518,11 @@
       "category": "seo",
       "check": "Open Graph tags (title/desc/image)",
       "severity": "medium",
-      "detail": "2/3 present",
+      "detail": "0/3 present",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-22",
-      "lastSeen": "2026-08-22",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -1611,11 +1611,11 @@
       "category": "google",
       "check": "Helpful-content depth (editorial ≥350 words)",
       "severity": "medium",
-      "detail": "343 words",
+      "detail": "54 words (crawlable)",
       "fixType": "manual",
       "status": "complete",
       "firstSeen": "2026-08-24",
-      "lastSeen": "2026-08-24",
+      "lastSeen": "2026-11-29",
       "attempts": 0,
       "history": [
         {
@@ -47815,19 +47815,3078 @@
       "assignedTo": "fixer",
       "coordination": "Manager → Fixer: one global colour-contrast token fix clears all of these (build-gated).",
       "resolvedOn": "2026-08-25"
+    },
+    "3d-printing/e-steps-calculator::No JavaScript errors": {
+      "id": "3d-printing/e-steps-calculator::No JavaScript errors",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Interactive tool hydrates": {
+      "id": "3d-printing/e-steps-calculator::Interactive tool hydrates",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Produces output for its input": {
+      "id": "3d-printing/e-steps-calculator::Produces output for its input",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Meta description (70–160 chars)": {
+      "id": "3d-printing/e-steps-calculator::Meta description (70–160 chars)",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "seo",
+      "check": "Meta description (70–160 chars)",
+      "severity": "high",
+      "detail": "0 chars",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 chars"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Exactly one <h1>": {
+      "id": "3d-printing/e-steps-calculator::Exactly one <h1>",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Canonical link present": {
+      "id": "3d-printing/e-steps-calculator::Canonical link present",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Structured data (JSON-LD)": {
+      "id": "3d-printing/e-steps-calculator::Structured data (JSON-LD)",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Enough unique content (≥200 words)": {
+      "id": "3d-printing/e-steps-calculator::Enough unique content (≥200 words)",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Has FAQ (≥3 questions)": {
+      "id": "3d-printing/e-steps-calculator::Has FAQ (≥3 questions)",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Helpful-content depth (editorial ≥350 words)": {
+      "id": "3d-printing/e-steps-calculator::Helpful-content depth (editorial ≥350 words)",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "google",
+      "check": "Helpful-content depth (editorial ≥350 words)",
+      "severity": "medium",
+      "detail": "54 words (crawlable)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words (crawlable)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "3d-printing/e-steps-calculator::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/e-steps-calculator::E-E-A-T signals (about link + publisher schema)": {
+      "id": "3d-printing/e-steps-calculator::E-E-A-T signals (about link + publisher schema)",
+      "tool": "3d-printing/e-steps-calculator",
+      "url": "https://lazytools.io/3d-printing/e-steps-calculator/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::No JavaScript errors": {
+      "id": "3d-printing/filament-calculator::No JavaScript errors",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::Interactive tool hydrates": {
+      "id": "3d-printing/filament-calculator::Interactive tool hydrates",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::Produces output for its input": {
+      "id": "3d-printing/filament-calculator::Produces output for its input",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::Exactly one <h1>": {
+      "id": "3d-printing/filament-calculator::Exactly one <h1>",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::Canonical link present": {
+      "id": "3d-printing/filament-calculator::Canonical link present",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::Structured data (JSON-LD)": {
+      "id": "3d-printing/filament-calculator::Structured data (JSON-LD)",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::Enough unique content (≥200 words)": {
+      "id": "3d-printing/filament-calculator::Enough unique content (≥200 words)",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::Has FAQ (≥3 questions)": {
+      "id": "3d-printing/filament-calculator::Has FAQ (≥3 questions)",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::Helpful-content depth (editorial ≥350 words)": {
+      "id": "3d-printing/filament-calculator::Helpful-content depth (editorial ≥350 words)",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "google",
+      "check": "Helpful-content depth (editorial ≥350 words)",
+      "severity": "medium",
+      "detail": "54 words (crawlable)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words (crawlable)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "3d-printing/filament-calculator::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-calculator::E-E-A-T signals (about link + publisher schema)": {
+      "id": "3d-printing/filament-calculator::E-E-A-T signals (about link + publisher schema)",
+      "tool": "3d-printing/filament-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-calculator/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::No JavaScript errors": {
+      "id": "3d-printing/filament-cost-calculator::No JavaScript errors",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Interactive tool hydrates": {
+      "id": "3d-printing/filament-cost-calculator::Interactive tool hydrates",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Produces output for its input": {
+      "id": "3d-printing/filament-cost-calculator::Produces output for its input",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Meta description (70–160 chars)": {
+      "id": "3d-printing/filament-cost-calculator::Meta description (70–160 chars)",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "seo",
+      "check": "Meta description (70–160 chars)",
+      "severity": "high",
+      "detail": "0 chars",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 chars"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Exactly one <h1>": {
+      "id": "3d-printing/filament-cost-calculator::Exactly one <h1>",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Canonical link present": {
+      "id": "3d-printing/filament-cost-calculator::Canonical link present",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Structured data (JSON-LD)": {
+      "id": "3d-printing/filament-cost-calculator::Structured data (JSON-LD)",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Enough unique content (≥200 words)": {
+      "id": "3d-printing/filament-cost-calculator::Enough unique content (≥200 words)",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Has FAQ (≥3 questions)": {
+      "id": "3d-printing/filament-cost-calculator::Has FAQ (≥3 questions)",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Helpful-content depth (editorial ≥350 words)": {
+      "id": "3d-printing/filament-cost-calculator::Helpful-content depth (editorial ≥350 words)",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "google",
+      "check": "Helpful-content depth (editorial ≥350 words)",
+      "severity": "medium",
+      "detail": "54 words (crawlable)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words (crawlable)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "3d-printing/filament-cost-calculator::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/filament-cost-calculator::E-E-A-T signals (about link + publisher schema)": {
+      "id": "3d-printing/filament-cost-calculator::E-E-A-T signals (about link + publisher schema)",
+      "tool": "3d-printing/filament-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/filament-cost-calculator/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::No JavaScript errors": {
+      "id": "3d-printing/flow-rate-calculator::No JavaScript errors",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Interactive tool hydrates": {
+      "id": "3d-printing/flow-rate-calculator::Interactive tool hydrates",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Produces output for its input": {
+      "id": "3d-printing/flow-rate-calculator::Produces output for its input",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Meta description (70–160 chars)": {
+      "id": "3d-printing/flow-rate-calculator::Meta description (70–160 chars)",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "seo",
+      "check": "Meta description (70–160 chars)",
+      "severity": "high",
+      "detail": "0 chars",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 chars"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Exactly one <h1>": {
+      "id": "3d-printing/flow-rate-calculator::Exactly one <h1>",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Canonical link present": {
+      "id": "3d-printing/flow-rate-calculator::Canonical link present",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Structured data (JSON-LD)": {
+      "id": "3d-printing/flow-rate-calculator::Structured data (JSON-LD)",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Enough unique content (≥200 words)": {
+      "id": "3d-printing/flow-rate-calculator::Enough unique content (≥200 words)",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Has FAQ (≥3 questions)": {
+      "id": "3d-printing/flow-rate-calculator::Has FAQ (≥3 questions)",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Helpful-content depth (editorial ≥350 words)": {
+      "id": "3d-printing/flow-rate-calculator::Helpful-content depth (editorial ≥350 words)",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "google",
+      "check": "Helpful-content depth (editorial ≥350 words)",
+      "severity": "medium",
+      "detail": "54 words (crawlable)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words (crawlable)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "3d-printing/flow-rate-calculator::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/flow-rate-calculator::E-E-A-T signals (about link + publisher schema)": {
+      "id": "3d-printing/flow-rate-calculator::E-E-A-T signals (about link + publisher schema)",
+      "tool": "3d-printing/flow-rate-calculator",
+      "url": "https://lazytools.io/3d-printing/flow-rate-calculator/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::No JavaScript errors": {
+      "id": "3d-printing/model-scale-calculator::No JavaScript errors",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Interactive tool hydrates": {
+      "id": "3d-printing/model-scale-calculator::Interactive tool hydrates",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Produces output for its input": {
+      "id": "3d-printing/model-scale-calculator::Produces output for its input",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Meta description (70–160 chars)": {
+      "id": "3d-printing/model-scale-calculator::Meta description (70–160 chars)",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "seo",
+      "check": "Meta description (70–160 chars)",
+      "severity": "high",
+      "detail": "0 chars",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 chars"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Exactly one <h1>": {
+      "id": "3d-printing/model-scale-calculator::Exactly one <h1>",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Canonical link present": {
+      "id": "3d-printing/model-scale-calculator::Canonical link present",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Structured data (JSON-LD)": {
+      "id": "3d-printing/model-scale-calculator::Structured data (JSON-LD)",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Enough unique content (≥200 words)": {
+      "id": "3d-printing/model-scale-calculator::Enough unique content (≥200 words)",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Has FAQ (≥3 questions)": {
+      "id": "3d-printing/model-scale-calculator::Has FAQ (≥3 questions)",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Helpful-content depth (editorial ≥350 words)": {
+      "id": "3d-printing/model-scale-calculator::Helpful-content depth (editorial ≥350 words)",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "google",
+      "check": "Helpful-content depth (editorial ≥350 words)",
+      "severity": "medium",
+      "detail": "54 words (crawlable)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words (crawlable)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "3d-printing/model-scale-calculator::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/model-scale-calculator::E-E-A-T signals (about link + publisher schema)": {
+      "id": "3d-printing/model-scale-calculator::E-E-A-T signals (about link + publisher schema)",
+      "tool": "3d-printing/model-scale-calculator",
+      "url": "https://lazytools.io/3d-printing/model-scale-calculator/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::No JavaScript errors": {
+      "id": "3d-printing/print-energy-cost-calculator::No JavaScript errors",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::Interactive tool hydrates": {
+      "id": "3d-printing/print-energy-cost-calculator::Interactive tool hydrates",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::Produces output for its input": {
+      "id": "3d-printing/print-energy-cost-calculator::Produces output for its input",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::Meta description (70–160 chars)": {
+      "id": "3d-printing/print-energy-cost-calculator::Meta description (70–160 chars)",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "seo",
+      "check": "Meta description (70–160 chars)",
+      "severity": "high",
+      "detail": "0 chars",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 chars"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::Exactly one <h1>": {
+      "id": "3d-printing/print-energy-cost-calculator::Exactly one <h1>",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::Canonical link present": {
+      "id": "3d-printing/print-energy-cost-calculator::Canonical link present",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::Structured data (JSON-LD)": {
+      "id": "3d-printing/print-energy-cost-calculator::Structured data (JSON-LD)",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::Enough unique content (≥200 words)": {
+      "id": "3d-printing/print-energy-cost-calculator::Enough unique content (≥200 words)",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::Has FAQ (≥3 questions)": {
+      "id": "3d-printing/print-energy-cost-calculator::Has FAQ (≥3 questions)",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "3d-printing/print-energy-cost-calculator::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/print-energy-cost-calculator::E-E-A-T signals (about link + publisher schema)": {
+      "id": "3d-printing/print-energy-cost-calculator::E-E-A-T signals (about link + publisher schema)",
+      "tool": "3d-printing/print-energy-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/print-energy-cost-calculator/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::No JavaScript errors": {
+      "id": "3d-printing/resin-cost-calculator::No JavaScript errors",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Interactive tool hydrates": {
+      "id": "3d-printing/resin-cost-calculator::Interactive tool hydrates",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Produces output for its input": {
+      "id": "3d-printing/resin-cost-calculator::Produces output for its input",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Meta description (70–160 chars)": {
+      "id": "3d-printing/resin-cost-calculator::Meta description (70–160 chars)",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "seo",
+      "check": "Meta description (70–160 chars)",
+      "severity": "high",
+      "detail": "0 chars",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 chars"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Exactly one <h1>": {
+      "id": "3d-printing/resin-cost-calculator::Exactly one <h1>",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Canonical link present": {
+      "id": "3d-printing/resin-cost-calculator::Canonical link present",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Structured data (JSON-LD)": {
+      "id": "3d-printing/resin-cost-calculator::Structured data (JSON-LD)",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Enough unique content (≥200 words)": {
+      "id": "3d-printing/resin-cost-calculator::Enough unique content (≥200 words)",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Has FAQ (≥3 questions)": {
+      "id": "3d-printing/resin-cost-calculator::Has FAQ (≥3 questions)",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Helpful-content depth (editorial ≥350 words)": {
+      "id": "3d-printing/resin-cost-calculator::Helpful-content depth (editorial ≥350 words)",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "google",
+      "check": "Helpful-content depth (editorial ≥350 words)",
+      "severity": "medium",
+      "detail": "54 words (crawlable)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words (crawlable)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "3d-printing/resin-cost-calculator::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/resin-cost-calculator::E-E-A-T signals (about link + publisher schema)": {
+      "id": "3d-printing/resin-cost-calculator::E-E-A-T signals (about link + publisher schema)",
+      "tool": "3d-printing/resin-cost-calculator",
+      "url": "https://lazytools.io/3d-printing/resin-cost-calculator/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::No JavaScript errors": {
+      "id": "3d-printing/volumetric-flow-calculator::No JavaScript errors",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Interactive tool hydrates": {
+      "id": "3d-printing/volumetric-flow-calculator::Interactive tool hydrates",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Produces output for its input": {
+      "id": "3d-printing/volumetric-flow-calculator::Produces output for its input",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Meta description (70–160 chars)": {
+      "id": "3d-printing/volumetric-flow-calculator::Meta description (70–160 chars)",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "seo",
+      "check": "Meta description (70–160 chars)",
+      "severity": "high",
+      "detail": "0 chars",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 chars"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Exactly one <h1>": {
+      "id": "3d-printing/volumetric-flow-calculator::Exactly one <h1>",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Canonical link present": {
+      "id": "3d-printing/volumetric-flow-calculator::Canonical link present",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Structured data (JSON-LD)": {
+      "id": "3d-printing/volumetric-flow-calculator::Structured data (JSON-LD)",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Enough unique content (≥200 words)": {
+      "id": "3d-printing/volumetric-flow-calculator::Enough unique content (≥200 words)",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Has FAQ (≥3 questions)": {
+      "id": "3d-printing/volumetric-flow-calculator::Has FAQ (≥3 questions)",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Helpful-content depth (editorial ≥350 words)": {
+      "id": "3d-printing/volumetric-flow-calculator::Helpful-content depth (editorial ≥350 words)",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "google",
+      "check": "Helpful-content depth (editorial ≥350 words)",
+      "severity": "medium",
+      "detail": "54 words (crawlable)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words (crawlable)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "3d-printing/volumetric-flow-calculator::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "3d-printing/volumetric-flow-calculator::E-E-A-T signals (about link + publisher schema)": {
+      "id": "3d-printing/volumetric-flow-calculator::E-E-A-T signals (about link + publisher schema)",
+      "tool": "3d-printing/volumetric-flow-calculator",
+      "url": "https://lazytools.io/3d-printing/volumetric-flow-calculator/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::No JavaScript errors": {
+      "id": "astronomy/age-on-other-planets::No JavaScript errors",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Interactive tool hydrates": {
+      "id": "astronomy/age-on-other-planets::Interactive tool hydrates",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Produces output for its input": {
+      "id": "astronomy/age-on-other-planets::Produces output for its input",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Meta description (70–160 chars)": {
+      "id": "astronomy/age-on-other-planets::Meta description (70–160 chars)",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "seo",
+      "check": "Meta description (70–160 chars)",
+      "severity": "high",
+      "detail": "0 chars",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 chars"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Exactly one <h1>": {
+      "id": "astronomy/age-on-other-planets::Exactly one <h1>",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Canonical link present": {
+      "id": "astronomy/age-on-other-planets::Canonical link present",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Structured data (JSON-LD)": {
+      "id": "astronomy/age-on-other-planets::Structured data (JSON-LD)",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Enough unique content (≥200 words)": {
+      "id": "astronomy/age-on-other-planets::Enough unique content (≥200 words)",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Has FAQ (≥3 questions)": {
+      "id": "astronomy/age-on-other-planets::Has FAQ (≥3 questions)",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Helpful-content depth (editorial ≥350 words)": {
+      "id": "astronomy/age-on-other-planets::Helpful-content depth (editorial ≥350 words)",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "google",
+      "check": "Helpful-content depth (editorial ≥350 words)",
+      "severity": "medium",
+      "detail": "54 words (crawlable)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words (crawlable)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "astronomy/age-on-other-planets::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/age-on-other-planets::E-E-A-T signals (about link + publisher schema)": {
+      "id": "astronomy/age-on-other-planets::E-E-A-T signals (about link + publisher schema)",
+      "tool": "astronomy/age-on-other-planets",
+      "url": "https://lazytools.io/astronomy/age-on-other-planets/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::No JavaScript errors": {
+      "id": "astronomy/angular-size-calculator::No JavaScript errors",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "functionality",
+      "check": "No JavaScript errors",
+      "severity": "critical",
+      "detail": "Failed to load resource: the server responded with a status of 404 ()",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "Failed to load resource: the server responded with a status of 404 ()"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Interactive tool hydrates": {
+      "id": "astronomy/angular-size-calculator::Interactive tool hydrates",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "functionality",
+      "check": "Interactive tool hydrates",
+      "severity": "critical",
+      "detail": "0 controls in <main>",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 controls in <main>"
+        }
+      ],
+      "effortHours": 10,
+      "eta": "~10h (2 days)",
+      "dueBy": "2026-11-30",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Produces output for its input": {
+      "id": "astronomy/angular-size-calculator::Produces output for its input",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "output",
+      "check": "Produces output for its input",
+      "severity": "high",
+      "detail": "output text length 0 (was 0)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "output text length 0 (was 0)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Meta description (70–160 chars)": {
+      "id": "astronomy/angular-size-calculator::Meta description (70–160 chars)",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "seo",
+      "check": "Meta description (70–160 chars)",
+      "severity": "high",
+      "detail": "0 chars",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 chars"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Exactly one <h1>": {
+      "id": "astronomy/angular-size-calculator::Exactly one <h1>",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "seo",
+      "check": "Exactly one <h1>",
+      "severity": "high",
+      "detail": "0 h1 tags",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 h1 tags"
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Canonical link present": {
+      "id": "astronomy/angular-size-calculator::Canonical link present",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "seo",
+      "check": "Canonical link present",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Structured data (JSON-LD)": {
+      "id": "astronomy/angular-size-calculator::Structured data (JSON-LD)",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "seo",
+      "check": "Structured data (JSON-LD)",
+      "severity": "medium",
+      "detail": "",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": ""
+        }
+      ],
+      "effortHours": 4,
+      "eta": "~4h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Enough unique content (≥200 words)": {
+      "id": "astronomy/angular-size-calculator::Enough unique content (≥200 words)",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "content",
+      "check": "Enough unique content (≥200 words)",
+      "severity": "medium",
+      "detail": "8 words",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "8 words"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Has FAQ (≥3 questions)": {
+      "id": "astronomy/angular-size-calculator::Has FAQ (≥3 questions)",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "content",
+      "check": "Has FAQ (≥3 questions)",
+      "severity": "medium",
+      "detail": "0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "0 FAQs"
+        }
+      ],
+      "effortHours": 8,
+      "eta": "~8h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Helpful-content depth (editorial ≥350 words)": {
+      "id": "astronomy/angular-size-calculator::Helpful-content depth (editorial ≥350 words)",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "google",
+      "check": "Helpful-content depth (editorial ≥350 words)",
+      "severity": "medium",
+      "detail": "54 words (crawlable)",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words (crawlable)"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-04",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::Not thin/scaled content (≥200 words + FAQ)": {
+      "id": "astronomy/angular-size-calculator::Not thin/scaled content (≥200 words + FAQ)",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "google",
+      "check": "Not thin/scaled content (≥200 words + FAQ)",
+      "severity": "high",
+      "detail": "54 words, 0 FAQs",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "54 words, 0 FAQs"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-01",
+      "sla": "on-track",
+      "assignedTo": "fixer"
+    },
+    "astronomy/angular-size-calculator::E-E-A-T signals (about link + publisher schema)": {
+      "id": "astronomy/angular-size-calculator::E-E-A-T signals (about link + publisher schema)",
+      "tool": "astronomy/angular-size-calculator",
+      "url": "https://lazytools.io/astronomy/angular-size-calculator/",
+      "category": "google",
+      "check": "E-E-A-T signals (about link + publisher schema)",
+      "severity": "low",
+      "detail": "about:false schema:false",
+      "fixType": "manual",
+      "status": "open",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "attempts": 0,
+      "history": [
+        {
+          "date": "2026-11-29",
+          "event": "opened",
+          "note": "about:false schema:false"
+        }
+      ],
+      "effortHours": 6,
+      "eta": "~6h (1 day)",
+      "dueBy": "2026-12-09",
+      "sla": "on-track",
+      "assignedTo": "fixer"
     }
   },
   "updated": "2026-11-29",
   "runs": [
-    {
-      "date": "2026-08-30",
-      "tools": 10,
-      "avg": 100,
-      "issues": 0,
-      "opened": 0,
-      "resolved": 0,
-      "challenged": 0
-    },
     {
       "date": "2026-08-31",
       "tools": 10,
@@ -48626,6 +51685,15 @@
       "avg": 100,
       "issues": 0,
       "opened": 0,
+      "resolved": 0,
+      "challenged": 0
+    },
+    {
+      "date": "2026-11-29",
+      "tools": 10,
+      "avg": 55,
+      "issues": 130,
+      "opened": 118,
       "resolved": 0,
       "challenged": 0
     }
@@ -50205,7 +53273,7 @@
       },
       {
         "date": "2026-11-29",
-        "auditor": 3.3,
+        "auditor": 4.3,
         "fixer": 4
       }
     ],
@@ -50296,7 +53364,7 @@
       },
       {
         "week": "2026-W48",
-        "auditor": 4.8,
+        "auditor": 4.9,
         "fixer": 4,
         "days": 7
       }
@@ -50309,7 +53377,7 @@
       "task": "Reviewed 8 research idea(s) (avg 4/5); approved 0. Tokens 0/400000.",
       "kpis": {
         "overdue": 0,
-        "onTrack": 0,
+        "onTrack": 118,
         "slaPct": 100,
         "tokensToday": 0,
         "tokenCap": 400000,
@@ -50323,11 +53391,11 @@
       "kpis": {
         "auditedTotal": 1073,
         "catalogue": 1115,
-        "lastAvg": 100
+        "lastAvg": 55
       },
       "score": {
-        "daily": 3.3,
-        "weekly": 4.8
+        "daily": 4.3,
+        "weekly": 4.9
       }
     },
     "fixer": {
@@ -50335,7 +53403,7 @@
       "status": "standby",
       "task": "Backlog clear — all findings resolved. Standing by for the next audit.",
       "kpis": {
-        "open": 0,
+        "open": 118,
         "fixable": 0,
         "systemic": 0,
         "verifying": 0,
