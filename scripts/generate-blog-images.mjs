@@ -1511,6 +1511,41 @@ const POSTS = [
     fact: 'lap = segment · split = total · lap = Δsplit',
     icon: '⏱️',
   },
+  {
+    slug: 'how-to-make-a-meme-guide',
+    kicker: 'IMAGE & MEME GUIDE',
+    lines: ['How to make a', 'meme: the classic', 'Impact text look'],
+    fact: 'white Impact text + black outline · nothing uploaded',
+    icon: '😂',
+  },
+  {
+    slug: 'robots-txt-guide',
+    kicker: 'SEO & DEV GUIDE',
+    lines: ['robots.txt: control', 'what search engines', 'crawl on your site'],
+    fact: 'controls crawling, not indexing · one rule per line',
+    icon: '🤖',
+  },
+  {
+    slug: 'word-cloud-guide',
+    kicker: 'TEXT TOOLS GUIDE',
+    lines: ['How to make a', 'word cloud from', 'any block of text'],
+    fact: 'count words, drop filler, size by frequency',
+    icon: '☁️',
+  },
+  {
+    slug: 'calculate-work-hours-guide',
+    kicker: 'PRODUCTIVITY GUIDE',
+    lines: ['How to calculate', 'work hours and', 'decimal hours'],
+    fact: '30 min = 0.5, not 0.30 · minutes ÷ 60 = decimal',
+    icon: '🕗',
+  },
+  {
+    slug: 'css-button-guide',
+    kicker: 'CSS & DESIGN GUIDE',
+    lines: ['How to style a', 'button in CSS with', 'hover and a11y'],
+    fact: 'background, padding, radius, no border, cursor pointer',
+    icon: '🔘',
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

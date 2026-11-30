@@ -6,14 +6,54 @@ export interface ImageToolDef {
   icon: string;
   description: string;
   lead: string;
-  widget: 'compress' | 'convert' | 'resize' | 'base64' | 'heic' | 'rotate' | 'circle' | 'split' | 'metadata' | 'annotate' | 'flip' | 'crop' | 'resizekb' | 'watermark' | 'favicon' | 'svgpng' | 'b64img' | 'combine' | 'dpi' | 'pngchunks';
+  widget: 'compress' | 'convert' | 'resize' | 'base64' | 'heic' | 'rotate' | 'circle' | 'split' | 'metadata' | 'annotate' | 'flip' | 'crop' | 'resizekb' | 'watermark' | 'favicon' | 'svgpng' | 'b64img' | 'combine' | 'dpi' | 'pngchunks' | 'meme' | 'ascii';
   how: string;
   note?: string;
   faqs: { q: string; a: string }[];
   keywords: string[];
+  /** ISO date; surfaces the tool in the homepage "Recently added" list. */
+  added?: string;
 }
 
 export const IMAGE_TOOLS: ImageToolDef[] = [
+  {
+    slug: 'meme-generator',
+    name: 'Meme Generator',
+    icon: '😂',
+    description: 'Make a meme in your browser: add top and bottom text to any image in the classic Impact style, then download. Nothing uploaded.',
+    lead: 'Upload an image, add top and bottom text in the classic meme style, and download, all in your browser, nothing uploaded.',
+    widget: 'meme',
+    added: '2026-11-30',
+    how: 'A classic meme is an image with bold white uppercase text and a black outline across the top and bottom. This generator does exactly that: you upload any image, type the top and bottom captions, adjust the font size, and it draws the text onto the picture using an HTML canvas, with the signature Impact font and heavy outline that make text readable over any background. Then you download the finished meme as a PNG. Because it all happens on a canvas in your browser, your image is never uploaded.',
+    note: 'The white-fill, black-stroke, uppercase Impact style is what makes meme text legible over busy photos, the outline keeps it readable whether the background is light or dark. Keep captions short so they fit on one line; very long text is scaled down to fit the width. Your image stays on your device throughout, which is both faster and more private than server-based meme makers.',
+    faqs: [
+      { q: 'How do I make a meme?', a: 'Upload an image, type your top and bottom text, and adjust the font size. This tool draws the captions onto the image in the classic bold white Impact style with a black outline, then lets you download it as a PNG, all in your browser.' },
+      { q: 'Why do memes use the Impact font with an outline?', a: 'The heavy Impact font and black outline keep white text readable over any background, light, dark or busy. It became the meme standard precisely because it stays legible on top of photos, which is why this generator uses it.' },
+      { q: 'Is my image uploaded to a server?', a: 'No. The image is drawn onto a canvas and the meme is created entirely in your browser, so your picture never leaves your device. It even works offline.' },
+      { q: 'Can I make a meme on my phone?', a: 'Yes. Upload a photo from your device, add the text, and download the result, it works on mobile browsers the same as on desktop.' },
+      { q: 'What image formats can I use?', a: 'Any common image your browser can open, JPG, PNG, WebP and more. The meme is exported as a PNG.' },
+    ],
+    keywords: ['meme generator', 'meme maker', 'make a meme', 'caption image', 'impact font meme', 'online meme generator'],
+  },
+  {
+    slug: 'image-to-ascii-art',
+    name: 'Image to ASCII Art Generator',
+    icon: '🔡',
+    description: 'Turn any image into text (ASCII) art in your browser. Adjustable width and inversion, copy or download the result. Nothing uploaded.',
+    lead: 'Upload an image and turn it into ASCII text art, adjust the width and invert, then copy or download. All in your browser.',
+    widget: 'ascii',
+    added: '2026-11-30',
+    how: 'ASCII art represents an image using text characters, dense characters like @ and # for dark areas, sparse ones like . and spaces for light areas. This tool draws your image onto a small hidden canvas at the resolution you choose (the width in characters), reads the brightness of each cell, and maps it to a character from a ramp. The result is a block of monospaced text that resembles your image. You can widen it for more detail, invert it for light-on-dark, and copy it or download it as a .txt file. It all runs in your browser.',
+    note: 'Images with clear contrast and a simple subject convert best, busy photos turn to noise at low widths. Because text characters are taller than they are wide, the tool squashes the row count so the art keeps the right proportions. Inverting swaps the character ramp, which suits dark-background terminals. The text works anywhere a monospaced font does: terminals, code comments, chat.',
+    faqs: [
+      { q: 'How do I convert an image to ASCII art?', a: 'Upload an image and the tool samples its brightness on a grid, mapping each cell to a text character (dark areas to dense characters, light areas to sparse ones). Adjust the width for more or less detail, then copy or download the text. It all happens in your browser.' },
+      { q: 'What images work best as ASCII art?', a: 'High-contrast images with a clear, simple subject, like a logo, silhouette or portrait, convert best. Busy, low-contrast photos become hard to read, especially at small widths. Increasing the width adds detail.' },
+      { q: 'Why does the art look squashed or stretched?', a: 'Monospaced characters are taller than they are wide, so the tool reduces the number of rows to compensate and keep the proportions right. Without that correction, ASCII art looks vertically stretched.' },
+      { q: 'Can I use the ASCII art in a terminal or code?', a: 'Yes. It is plain text, so it works anywhere a monospaced font is used, terminals, code comments, README files, chat messages. The invert option suits dark backgrounds.' },
+      { q: 'Is my image uploaded?', a: 'No. The conversion runs entirely in your browser; your image is never sent to a server.' },
+    ],
+    keywords: ['image to ascii', 'ascii art generator', 'photo to ascii', 'image to text art', 'ascii art from image', 'picture to ascii'],
+  },
   {
     slug: 'heic-to-jpg',
     name: 'HEIC to JPG Converter',

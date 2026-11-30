@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-label="The anatomy of a meme: an image with bold white uppercase Impact text and a black outline across the top and bottom.">
+  <defs>
+    <style>
+      .h { font: 800 44px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #0f172a; }
+      .lab { font: 700 24px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #1e3a8a; }
+      .note { font: 600 24px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #475569; }
+      .foot { font: 600 26px Consolas,Menlo,monospace; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" fill="#f8fafc"/>
+  <text x="600" y="60" text-anchor="middle" class="h">Anatomy of a meme</text>
+
+  <!-- meme frame -->
+  <g transform="translate(400 100)">
+    <rect x="0" y="0" width="400" height="420" rx="10" fill="#cbd5e1"/>
+    <rect x="0" y="0" width="400" height="420" rx="10" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <text x="200" y="230" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#64748b">your image</text>
+    <!-- top text -->
+    <text x="200" y="64" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="46" font-weight="900" fill="#ffffff" stroke="#000000" stroke-width="5" paint-order="stroke" letter-spacing="1">TOP TEXT</text>
+    <!-- bottom text -->
+    <text x="200" y="400" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="46" font-weight="900" fill="#ffffff" stroke="#000000" stroke-width="5" paint-order="stroke" letter-spacing="1">BOTTOM TEXT</text>
+  </g>
+
+  <!-- callouts -->
+  <text x="120" y="150" class="lab">Impact font</text>
+  <text x="120" y="182" class="note">uppercase, bold</text>
+  <text x="900" y="150" class="lab">White fill</text>
+  <text x="900" y="182" class="note">+ black outline</text>
+  <text x="120" y="470" class="note">= readable over</text>
+  <text x="120" y="502" class="note">any background</text>
+  <text x="900" y="470" class="note">no watermark</text>
+  <text x="900" y="502" class="note">nothing uploaded</text>
+
+  <rect x="330" y="600" width="540" height="52" rx="14" fill="#1e3a8a"/>
+  <text x="600" y="635" text-anchor="middle" class="foot">lazytools.io/image/meme-generator</text>
+</svg>

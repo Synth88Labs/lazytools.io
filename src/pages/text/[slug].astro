@@ -9,6 +9,8 @@ import PrivacyStrip from '../../components/PrivacyStrip.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import RatingWidget from '../../components/RatingWidget.tsx';
 import CounterTool from '../../components/text/CounterTool.tsx';
+import WordCloudTool from '../../components/text/WordCloudTool.tsx';
+import MarkdownEditorTool from '../../components/text/MarkdownEditorTool.tsx';
 import TextTransformTool from '../../components/text/TextTransformTool.tsx';
 import InvisibleCharTool from '../../components/text/InvisibleCharTool.tsx';
 import HomoglyphTool from '../../components/text/HomoglyphTool.tsx';
@@ -85,6 +87,8 @@ const schema = [
       {tool.widget === 'linepicker' && <RandomLinePickerTool client:load />}
       {tool.widget === 'compare-lists' && <CompareListsTool client:load />}
       {tool.widget === 'tts' && <TextToSpeechTool client:load />}
+      {tool.widget === 'wordcloud' && <WordCloudTool client:load />}
+      {tool.widget === 'markdown' && <MarkdownEditorTool client:load />}
     </div>
 
     <div class="mt-4">

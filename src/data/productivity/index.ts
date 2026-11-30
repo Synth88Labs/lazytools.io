@@ -6,7 +6,7 @@ export interface ProductivityToolDef {
   icon: string;
   description: string;
   lead: string;
-  widget: 'pomodoro' | 'countdown' | 'meeting-cost' | 'eisenhower' | 'habit' | 'kanban' | 'mindmap' | 'gantt' | 'decision-matrix' | 'rice' | 'swot' | 'pros-cons' | 'flowchart' | 'whiteboard' | 'time-blocking' | 'okr' | 'checklist' | 'retro' | 'eye-rest' | 'swimlane' | 'wheel' | 'notepad' | 'device-test' | 'stopwatch';
+  widget: 'pomodoro' | 'countdown' | 'meeting-cost' | 'eisenhower' | 'habit' | 'kanban' | 'mindmap' | 'gantt' | 'decision-matrix' | 'rice' | 'swot' | 'pros-cons' | 'flowchart' | 'whiteboard' | 'time-blocking' | 'okr' | 'checklist' | 'retro' | 'eye-rest' | 'swimlane' | 'wheel' | 'notepad' | 'device-test' | 'stopwatch' | 'tally' | 'timesheet';
   how: string;
   note?: string;
   faqs: { q: string; a: string }[];
@@ -16,6 +16,44 @@ export interface ProductivityToolDef {
 }
 
 export const PRODUCTIVITY_TOOLS: ProductivityToolDef[] = [
+  {
+    slug: 'tally-counter',
+    name: 'Tally Counter',
+    icon: '🔢',
+    description: 'A free online tally counter, click to count, with multiple counters, custom step and reset. Saved in your browser, works offline.',
+    lead: 'Click to count, add as many counters as you need, set a step, and reset, all saved in your browser.',
+    widget: 'tally',
+    added: '2026-11-30',
+    how: 'A tally counter keeps a running count that you bump up (or down) with a button, the digital version of a handheld clicker. This one lets you run several named counters at once, each with its own custom step, so you can count different things in parallel, people entering a room, inventory, laps, reps, birds, anything. Your counts are saved automatically in your browser\'s local storage, so they survive a page refresh, and the whole thing works offline. Nothing is uploaded.',
+    note: 'The big plus button is sized for fast, repeated tapping, and the step control lets you count in twos, fives or any increment. Because counts persist in local storage on your device, you can close the tab and come back to the same numbers, but clearing your browser data will reset them, and they are not synced across devices. For counting in a crowd or a workshop, it beats pen and paper.',
+    faqs: [
+      { q: 'What is a tally counter used for?', a: 'Counting repeated events by hand: people entering a venue, stock during inventory, laps, exercise reps, attendance, or anything you would use a handheld clicker for. The digital version adds multiple counters and a custom step.' },
+      { q: 'Can I run more than one counter at once?', a: 'Yes. Add as many named counters as you need and count several things in parallel, each with its own value and step. It is handy for tracking multiple categories at the same time.' },
+      { q: 'Are my counts saved if I close the page?', a: 'Yes. Counts are stored in your browser\'s local storage, so they persist across refreshes and reopening the tab. They stay on your device and are not uploaded or synced to other devices.' },
+      { q: 'How do I count in steps other than one?', a: 'Set the step value on a counter, and each tap adds or subtracts that amount, so you can count in twos, fives, tens or any increment you choose.' },
+      { q: 'Does it work offline?', a: 'Yes. Once loaded it runs entirely in your browser with no connection needed, so you can count anywhere.' },
+    ],
+    keywords: ['tally counter', 'online counter', 'click counter', 'count clicker', 'digital tally counter', 'free online counter'],
+  },
+  {
+    slug: 'timesheet-calculator',
+    name: 'Timesheet Calculator (Work Hours)',
+    icon: '🕒',
+    description: 'Calculate work hours from start and end times with breaks, total hours and pay. Handles overnight shifts. Free, in your browser.',
+    lead: 'Enter start and end times and breaks for each day to get your total work hours, and your pay if you add an hourly rate.',
+    widget: 'timesheet',
+    added: '2026-11-30',
+    how: 'This timesheet adds up work hours from clock-in and clock-out times. For each day you enter a start time, an end time and a break in minutes, and it computes the hours worked, handling shifts that cross midnight correctly. It totals every row into your weekly hours (shown both as a decimal and in hours and minutes), and if you add an hourly rate it multiplies through to show your gross pay. It is ideal for logging a week of work, checking a payslip or invoicing by the hour. Everything is calculated in your browser.',
+    note: 'The total is shown as a decimal (for example 38.50 hours) because payroll is usually calculated on decimal hours, 30 minutes is 0.5, not 0.30. Overnight shifts are handled by assuming the end time is the next day when it is earlier than the start. The pay figure is gross (before tax and deductions); your take-home will be lower. Nothing you enter is stored or uploaded.',
+    faqs: [
+      { q: 'How do I calculate work hours from start and end times?', a: 'Subtract the start time from the end time, then subtract any break. This calculator does it per day and converts to decimal hours, so 9:00 to 17:00 with a 30-minute break is 7.5 hours. It then totals all your days.' },
+      { q: 'How do I convert minutes to decimal hours?', a: 'Divide the minutes by 60: 30 minutes is 0.5 hours, 15 minutes is 0.25. Payroll uses decimal hours, so 8 hours 30 minutes is 8.5, not 8.30. The calculator shows both the decimal total and hours-and-minutes.' },
+      { q: 'Does it handle overnight shifts?', a: 'Yes. If the end time is earlier than the start time, it assumes the shift ends the next day and calculates across midnight, so a 22:00 to 06:00 shift comes out as 8 hours.' },
+      { q: 'Can it calculate my pay?', a: 'Yes. Add an hourly rate and it multiplies your total hours by the rate to show gross pay (before tax and deductions). Leave the rate blank to just see hours.' },
+      { q: 'Is my timesheet data uploaded?', a: 'No. All calculations happen in your browser and nothing you enter is sent anywhere.' },
+    ],
+    keywords: ['timesheet calculator', 'work hours calculator', 'time card calculator', 'hours calculator', 'time clock calculator', 'work time calculator'],
+  },
   {
     slug: 'stopwatch',
     name: 'Online Stopwatch',

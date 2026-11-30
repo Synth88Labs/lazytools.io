@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-label="A robots.txt file with User-agent star, Disallow slash admin and a Sitemap line. Note: robots.txt controls crawling, not indexing.">
+  <defs>
+    <style>
+      .h { font: 800 44px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #0f172a; }
+      .code { font: 700 26px Consolas,Menlo,monospace; fill: #e2e8f0; }
+      .cm { font: 700 26px Consolas,Menlo,monospace; fill: #7ef0c0; }
+      .warn { font: 800 28px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #b45309; }
+      .foot { font: 600 26px Consolas,Menlo,monospace; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" fill="#f8fafc"/>
+  <text x="600" y="60" text-anchor="middle" class="h">robots.txt in a nutshell</text>
+
+  <!-- file -->
+  <g transform="translate(120 100)">
+    <rect x="0" y="0" width="960" height="250" rx="16" fill="#0f172a"/>
+    <text x="36" y="56" class="code">User-agent: *          <tspan class="cm"># which crawler</tspan></text>
+    <text x="36" y="100" class="code">Disallow: /admin/       <tspan class="cm"># block a path</tspan></text>
+    <text x="36" y="144" class="code">Disallow: /*.pdf$       <tspan class="cm"># block a type</tspan></text>
+    <text x="36" y="188" class="code"> </text>
+    <text x="36" y="214" class="code">Sitemap: /sitemap.xml   <tspan class="cm"># find pages</tspan></text>
+  </g>
+
+  <!-- warning box -->
+  <rect x="120" y="380" width="960" height="150" rx="16" fill="#fffbeb" stroke="#fcd34d" stroke-width="3"/>
+  <text x="600" y="432" text-anchor="middle" class="warn">⚠ Controls CRAWLING, not INDEXING</text>
+  <text x="600" y="478" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',Arial,sans-serif" font-size="24" font-weight="600" fill="#92400e">A blocked page can still appear in results. To remove it,</text>
+  <text x="600" y="508" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',Arial,sans-serif" font-size="24" font-weight="600" fill="#92400e">use a noindex tag and ALLOW crawling.</text>
+
+  <rect x="320" y="600" width="560" height="52" rx="14" fill="#1e3a8a"/>
+  <text x="600" y="635" text-anchor="middle" class="foot">lazytools.io/dev/robots-txt-generator</text>
+</svg>

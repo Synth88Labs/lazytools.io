@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-label="Text becomes a word cloud: frequent words are drawn large, common filler words like the and of are removed.">
+  <defs>
+    <style>
+      .h { font: 800 44px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #0f172a; }
+      .lab { font: 700 24px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #475569; }
+      .foot { font: 600 26px Consolas,Menlo,monospace; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" fill="#f8fafc"/>
+  <text x="600" y="60" text-anchor="middle" class="h">From text to word cloud</text>
+
+  <!-- step 1 text -->
+  <text x="110" y="140" class="lab">Count words &#183; drop filler (the, and, of) &#183; size by frequency</text>
+
+  <!-- cloud -->
+  <g font-family="'Plus Jakarta Sans','Segoe UI',Arial,sans-serif" font-weight="800" text-anchor="middle">
+    <text x="320" y="300" font-size="88" fill="#1d87f1">quality</text>
+    <text x="650" y="280" font-size="60" fill="#059669">service</text>
+    <text x="900" y="300" font-size="46" fill="#ea580c">price</text>
+    <text x="300" y="370" font-size="40" fill="#7c3aed">friendly</text>
+    <text x="560" y="372" font-size="52" fill="#db2777">fast</text>
+    <text x="820" y="372" font-size="36" fill="#0891b2">clean</text>
+    <text x="420" y="440" font-size="34" fill="#ca8a04">value</text>
+    <text x="640" y="444" font-size="42" fill="#1e3a8a">delivery</text>
+    <text x="880" y="440" font-size="30" fill="#059669">staff</text>
+  </g>
+
+  <text x="600" y="540" text-anchor="middle" class="lab">Biggest word = most frequent &#183; great for reviews, surveys, notes</text>
+
+  <rect x="320" y="600" width="560" height="52" rx="14" fill="#1e3a8a"/>
+  <text x="600" y="635" text-anchor="middle" class="foot">lazytools.io/text/word-cloud-generator</text>
+</svg>

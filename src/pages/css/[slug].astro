@@ -20,6 +20,8 @@ import ClipPathTool from '../../components/css/ClipPathTool.tsx';
 import CssTransformTool from '../../components/css/CssTransformTool.tsx';
 import CssAnimationTool from '../../components/css/CssAnimationTool.tsx';
 import CssLoaderTool from '../../components/css/CssLoaderTool.tsx';
+import CssButtonTool from '../../components/css/CssButtonTool.tsx';
+import CssScrollbarTool from '../../components/css/CssScrollbarTool.tsx';
 import { CSS_TOOLS, type CssToolDef } from '../../data/css/index';
 import { breadcrumbSchema, webApplicationSchema, faqSchema } from '../../lib/schema';
 import { ratingFor } from '../../lib/ratings';
@@ -73,6 +75,8 @@ const schema = [
       {tool.widget === 'transform' && <CssTransformTool client:load />}
       {tool.widget === 'animation' && <CssAnimationTool client:load />}
       {tool.widget === 'loader' && <CssLoaderTool client:load />}
+      {tool.widget === 'button' && <CssButtonTool client:load />}
+      {tool.widget === 'scrollbar' && <CssScrollbarTool client:load />}
     </div>
 
     <div class="mt-4">

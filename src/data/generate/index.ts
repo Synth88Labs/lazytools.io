@@ -6,16 +6,94 @@ export interface GenToolDef {
   icon: string;
   description: string;
   lead: string;
-  widget: 'password' | 'uuid' | 'qr' | 'random-number' | 'lorem' | 'wifi-qr' | 'vcard-qr' | 'message-qr' | 'barcode' | 'id' | 'passphrase' | 'dice' | 'mac' | 'testcard' | 'qr-scan' | 'ics';
+  widget: 'password' | 'uuid' | 'qr' | 'random-number' | 'lorem' | 'wifi-qr' | 'vcard-qr' | 'message-qr' | 'barcode' | 'id' | 'passphrase' | 'dice' | 'mac' | 'testcard' | 'qr-scan' | 'ics' | 'love' | 'username' | 'fakedata' | 'signature';
   /** for widget:'id', which tab (v4/v7/ulid/nanoid) the page defaults to */
   variant?: 'v4' | 'v7' | 'ulid' | 'nanoid';
   how: string;
   note?: string;
   faqs: { q: string; a: string }[];
   keywords: string[];
+  /** ISO date; surfaces the tool in the homepage "Recently added" list. */
+  added?: string;
 }
 
 export const GEN_TOOLS: GenToolDef[] = [
+  {
+    slug: 'username-generator',
+    name: 'Username Generator',
+    icon: '🆔',
+    description: 'Generate unique, memorable usernames and gamertags, two words, words plus numbers, or gamer style. Free, in your browser.',
+    lead: 'Generate a batch of unique usernames in one click, pick a style and copy the one you like.',
+    widget: 'username',
+    added: '2026-11-30',
+    how: 'A good username is easy to remember, easy to type, and ideally available. This generator combines a curated list of adjectives and nouns, optionally with a number, to produce memorable handles in a few styles: two capitalised words (SwiftFalcon), words with a number (SwiftFalcon482), or a lowercase gamer tag with a separator (swift_falcon482). It makes ten at a time so you can pick a favourite, and it all runs in your browser. Click to copy the one you want.',
+    note: 'The generator produces ideas, not guarantees of availability, every platform has its own taken names and rules (length, allowed characters). Check your chosen handle on the site before you commit, and consider reserving the same name across platforms for a consistent identity. Avoid putting personal information (birth year, real name) in a public username.',
+    faqs: [
+      { q: 'How do I come up with a good username?', a: 'Combine two memorable words (an adjective and a noun) and optionally a number, keep it short and easy to type, and avoid personal details. This generator does exactly that, producing batches of ideas in different styles so you can pick one that fits.' },
+      { q: 'Are the generated usernames available?', a: 'Not guaranteed, availability depends on each platform. The tool creates memorable combinations, but you should check your favourite on the specific site (and its length and character rules) before registering.' },
+      { q: 'What makes a good gamer tag?', a: 'Something distinctive and easy to say, often a word pair with a number or separator. The gamer style here produces lowercase handles like swift_falcon482. Keep it clean and consistent across platforms.' },
+      { q: 'Should I use the same username everywhere?', a: 'Using the same handle across platforms builds a recognisable identity and makes you easier to find, which is useful for creators. Just avoid embedding private information in a public name.' },
+      { q: 'Is anything uploaded?', a: 'No. Usernames are generated in your browser and nothing is sent to a server.' },
+    ],
+    keywords: ['username generator', 'random username generator', 'gamertag generator', 'cool username generator', 'username ideas', 'aesthetic username generator'],
+  },
+  {
+    slug: 'fake-data-generator',
+    name: 'Fake Data Generator',
+    icon: '🪪',
+    description: 'Generate realistic fake names, emails, addresses and phone numbers for testing and mockups. Entirely fictional, in your browser.',
+    lead: 'Generate a realistic but entirely fictional identity, name, email, address, phone and more, for testing and design mockups.',
+    widget: 'fakedata',
+    added: '2026-11-30',
+    how: 'Developers and designers constantly need placeholder data: a plausible name, email, username, phone number and address to fill a form, seed a database, or populate a mockup, without using a real person\'s details. This generator builds a complete fictional identity from curated name and place lists, formatted realistically, with one click to copy each field. Everything is random and made up, and it runs in your browser so nothing is logged.',
+    note: 'The data is entirely fictional and uses example domains (example.com) and made-up numbers, so it is safe for demos and tests. Do not treat it as a source of real, valid or deliverable addresses, emails or phone numbers, it is placeholder data only. Any resemblance to a real person, address or number is coincidental.',
+    faqs: [
+      { q: 'What is fake data used for?', a: 'Testing and design: filling forms, seeding databases, building mockups and demos, and QA, all without exposing a real person\'s information. Realistic placeholder data makes interfaces and tests look and behave as they would with real input.' },
+      { q: 'Is the generated data real?', a: 'No. Names, emails, addresses and numbers are randomly assembled from lists and use example domains, so they are entirely fictional. They are safe for testing but are not valid, deliverable or tied to any real person.' },
+      { q: 'Can I use this data in production?', a: 'Only as placeholder or seed data in non-production contexts. It is not real contact information, so never use it to actually email, call or mail anyone, it exists purely for mockups and tests.' },
+      { q: 'Why generate fake data instead of using real examples?', a: 'Using real people\'s details in tests or demos risks privacy and compliance problems. Fictional data gives you realistic-looking input with none of that risk, which is why it is standard practice in development.' },
+      { q: 'Is anything uploaded?', a: 'No. The data is generated in your browser and never sent anywhere.' },
+    ],
+    keywords: ['fake data generator', 'fake name generator', 'test data generator', 'dummy data generator', 'random name generator', 'fake address generator'],
+  },
+  {
+    slug: 'signature-generator',
+    name: 'Signature Generator',
+    icon: '✍️',
+    description: 'Draw your signature online and download it as a transparent PNG for documents, PDFs and emails. Private, in your browser.',
+    lead: 'Draw your signature with a mouse, trackpad or finger, then download it as a transparent PNG, nothing uploaded.',
+    widget: 'signature',
+    added: '2026-11-30',
+    how: 'This tool gives you a canvas to draw your signature on, with an adjustable pen colour and thickness, and lets you download the result as a transparent PNG. Because the background is transparent, the image drops cleanly onto documents, PDFs, contracts and email footers without a white box around it. The drawing happens on an HTML canvas in your browser, so your signature is never uploaded, which matters for something as personal as a signature.',
+    note: 'A transparent PNG is the most flexible format: it layers over any document background. For a crisp result, draw slowly and use a thicker pen. Keep in mind that a drawn-image signature is suitable for informal or internal documents; legally binding e-signatures on formal contracts often need a dedicated e-signature service that records intent and an audit trail. For personal privacy, note that the signature never leaves your device here.',
+    faqs: [
+      { q: 'How do I create a digital signature online?', a: 'Draw your signature on the canvas with a mouse, trackpad or finger, adjust the pen colour and thickness, and download it as a transparent PNG. You can then drop the image into documents, PDFs or email signatures.' },
+      { q: 'Why is a transparent PNG best for a signature?', a: 'Because it has no background, so it layers cleanly over any document or coloured area without a white rectangle around it. That makes it look like a real signed signature rather than a pasted image.' },
+      { q: 'Is a drawn signature legally binding?', a: 'A drawn-image signature works for informal and many internal documents, but legally binding e-signatures on formal contracts usually require a dedicated e-signature platform that captures intent, identity and an audit trail. Check the requirements for your document.' },
+      { q: 'Is my signature uploaded or stored?', a: 'No. The signature is drawn and exported entirely in your browser and is never sent to a server, which is important for keeping something as sensitive as your signature private.' },
+      { q: 'Can I use it on a phone?', a: 'Yes. The canvas supports touch, so you can sign with your finger on a phone or tablet and download the PNG the same way.' },
+    ],
+    keywords: ['signature generator', 'online signature', 'draw signature online', 'signature maker', 'digital signature png', 'create signature'],
+  },
+  {
+    slug: 'love-calculator',
+    name: 'Love Calculator',
+    icon: '💘',
+    description: 'A fun love calculator: enter two names to get a compatibility percentage and a playful message. Just for fun, in your browser.',
+    lead: 'Enter two names and get a love-compatibility percentage, just for fun. The same names always give the same result.',
+    widget: 'love',
+    added: '2026-11-30',
+    how: 'This is a light-hearted love calculator: type two names and it returns a compatibility percentage with a playful message. It works by turning the two names (combined in a fixed order, so it does not matter who you enter first) into a number with a simple hash, then mapping that to a 0 to 100 score. Because the maths is deterministic, the same pair of names always gives the same result, which is half the fun. It runs entirely in your browser.',
+    note: 'This is pure entertainment, not a real measure of compatibility, the score comes from the letters in the names, nothing more. It is a bit of fun to share with friends, not relationship advice. The result is consistent for a given pair of names precisely because it is a fixed calculation rather than random.',
+    faqs: [
+      { q: 'How does the love calculator work?', a: 'It combines the two names into one string (in a fixed order so input order does not matter), hashes it to a number, and maps that to a percentage from 0 to 100. It is a deterministic calculation based purely on the letters, so the same names always give the same score.' },
+      { q: 'Is the love calculator accurate?', a: 'No, it is purely for fun. The percentage comes from the characters in the names and has nothing to do with real compatibility. Treat it as a playful novelty to share, not as any kind of advice.' },
+      { q: 'Why do the same names always give the same result?', a: 'Because the calculation is deterministic, not random. It maps the combined names to a fixed number, so the result is stable and repeatable, which makes it fun to compare the same pairings over time.' },
+      { q: 'Does the order of names matter?', a: 'No. The two names are sorted before the calculation, so entering them in either order gives the same percentage.' },
+      { q: 'Is anything uploaded?', a: 'No. The calculation runs entirely in your browser; the names you enter are never sent anywhere.' },
+    ],
+    keywords: ['love calculator', 'love compatibility test', 'love percentage calculator', 'name compatibility calculator', 'crush calculator', 'relationship calculator'],
+  },
   {
     slug: 'password-generator',
     name: 'Password Generator',

@@ -16,7 +16,7 @@ export interface TextToolDef {
   description: string;
   lead: string;
   /** 'counter' = live stats; 'transform' = input→output; others = custom islands */
-  widget: 'counter' | 'transform' | 'invisible' | 'homoglyph' | 'diff' | 'readability' | 'unicode' | 'frequency' | 'bionic' | 'numwords' | 'upsidedown' | 'linepicker' | 'compare-lists' | 'tts';
+  widget: 'counter' | 'transform' | 'invisible' | 'homoglyph' | 'diff' | 'readability' | 'unicode' | 'frequency' | 'bionic' | 'numwords' | 'upsidedown' | 'linepicker' | 'compare-lists' | 'tts' | 'wordcloud' | 'markdown';
   computeId?: string;
   options?: TextToolOption[];
   /** sample text preloaded so the tool demonstrates itself */
@@ -25,11 +25,51 @@ export interface TextToolDef {
   note?: string;
   faqs: { q: string; a: string }[];
   keywords: string[];
+  /** ISO date; surfaces the tool in the homepage "Recently added" list. */
+  added?: string;
 }
 
 const LINES_SAMPLE = 'banana\napple\ncherry\napple\nBanana\ndate';
 
 export const TEXT_TOOLS: TextToolDef[] = [
+  {
+    slug: 'word-cloud-generator',
+    name: 'Word Cloud Generator',
+    icon: '☁️',
+    description: 'Turn any text into a word cloud, the most frequent words shown biggest. Paste text, see the cloud, download a PNG. In your browser.',
+    lead: 'Paste text and get a word cloud where the most frequent words appear largest, download it as a PNG, nothing uploaded.',
+    widget: 'wordcloud',
+    added: '2026-11-30',
+    how: 'A word cloud visualises which words appear most in a body of text by drawing frequent words larger than rare ones. This tool counts how often each word appears in your text, filters out common filler words (the, and, of and so on) so the meaningful words stand out, and sizes and colours the top words accordingly. You see the cloud update as you type, and you can download it as a PNG image for a report, slide or social post. It all runs in your browser.',
+    note: 'Longer text makes a richer, more meaningful cloud, a sentence or two has too little signal. Removing stop words is what makes a word cloud useful: without it, the biggest words would always be "the" and "and". Word clouds are great for a quick, visual sense of themes (in reviews, survey answers, articles), though they are a rough summary, not a precise analysis.',
+    faqs: [
+      { q: 'How do I make a word cloud?', a: 'Paste your text and the tool counts word frequencies, removes common filler words, and sizes each remaining word by how often it appears, biggest for the most frequent. You can then download the cloud as a PNG. It updates live as you edit the text.' },
+      { q: 'What is a word cloud good for?', a: 'A quick visual sense of the dominant themes in text, customer reviews, survey responses, an article, meeting notes, where the most-mentioned words jump out. It is a summary at a glance, not a precise statistical analysis.' },
+      { q: 'Why are words like "the" and "and" removed?', a: 'Those common filler words (stop words) appear constantly in any text, so if they were kept they would dominate the cloud and hide the meaningful words. Removing them is what makes the cloud reflect the actual topic.' },
+      { q: 'Can I download the word cloud?', a: 'Yes. The tool renders the cloud to an image you can download as a PNG, ready for a report, slide deck or social post.' },
+      { q: 'Is my text uploaded?', a: 'No. The word cloud is generated in your browser; your text is never sent to a server.' },
+    ],
+    keywords: ['word cloud generator', 'word cloud maker', 'free word cloud', 'tag cloud generator', 'word cloud from text', 'create word cloud'],
+  },
+  {
+    slug: 'markdown-editor',
+    name: 'Markdown Editor',
+    icon: '📝',
+    description: 'A live Markdown editor: type Markdown and see the formatted HTML preview instantly, then copy the HTML. In your browser, nothing uploaded.',
+    lead: 'Type Markdown on the left and see the formatted preview on the right, instantly. Copy the HTML when you are done.',
+    widget: 'markdown',
+    added: '2026-11-30',
+    how: 'Markdown is a lightweight way to write formatted text using plain characters: # for headings, ** for bold, - for lists, > for quotes, and so on. This editor parses your Markdown as you type and shows the rendered result side by side, supporting headings, bold and italic, links and images, inline code and code blocks, lists, blockquotes and horizontal rules. When the preview looks right, you can copy the generated HTML to paste into a website, email or CMS. The parsing happens entirely in your browser, so nothing you write is uploaded.',
+    note: 'Markdown keeps your writing readable in its raw form while converting cleanly to HTML, which is why it is used across GitHub, Reddit, documentation and static sites. This editor covers the common CommonMark-style syntax; very advanced extensions (tables, footnotes, custom containers) vary by platform. Your text stays on your device, making it a private scratchpad as well as a converter.',
+    faqs: [
+      { q: 'What is Markdown?', a: 'Markdown is a simple syntax for formatting plain text: # for headings, **bold**, *italic*, - for bullet lists, > for quotes, and [text](url) for links. It stays readable as plain text and converts cleanly to HTML, which is why it is used on GitHub, Reddit, docs and blogs.' },
+      { q: 'How does a Markdown editor work?', a: 'You type Markdown and the editor parses it in real time, converting the syntax to formatted HTML shown in a live preview. This tool updates the preview as you type and lets you copy the resulting HTML.' },
+      { q: 'What Markdown features are supported?', a: 'Headings, bold and italic, links and images, inline code and fenced code blocks, ordered and unordered lists, blockquotes, strikethrough and horizontal rules, the common CommonMark-style set. Platform-specific extensions like tables may vary.' },
+      { q: 'Can I get the HTML out?', a: 'Yes. A copy button gives you the rendered HTML, ready to paste into a website, CMS, email or anywhere that accepts HTML.' },
+      { q: 'Is my writing uploaded?', a: 'No. The Markdown is parsed and previewed entirely in your browser, so your text never leaves your device, it doubles as a private scratchpad.' },
+    ],
+    keywords: ['markdown editor', 'markdown preview', 'online markdown editor', 'markdown to html editor', 'live markdown editor', 'markdown previewer'],
+  },
   {
     slug: 'word-counter',
     name: 'Word Counter',

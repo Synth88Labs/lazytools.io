@@ -16,7 +16,7 @@ export interface DevToolDef {
   description: string;
   lead: string;
   /** 'transform' uses DevTransformTool; 'hash' uses HashTool; 'llm-tokens' uses LlmTokenCounterTool */
-  widget: 'transform' | 'hash' | 'llm-tokens' | 'eth-units' | 'keccak' | 'eip55' | 'har' | 'sqlformat' | 'jsondiff' | 'hmac' | 'jwtenc' | 'utm' | 'barcodeval' | 'imeival' | 'snowflake' | 'checksum' | 'protobuf' | 'cbor' | 'ieee754' | 'emailheaders' | 'jwkthumb' | 'metatags';
+  widget: 'transform' | 'hash' | 'llm-tokens' | 'eth-units' | 'keccak' | 'eip55' | 'har' | 'sqlformat' | 'jsondiff' | 'hmac' | 'jwtenc' | 'utm' | 'barcodeval' | 'imeival' | 'snowflake' | 'checksum' | 'protobuf' | 'cbor' | 'ieee754' | 'emailheaders' | 'jwkthumb' | 'metatags' | 'robots' | 'htaccess' | 'htmlentity';
   computeId?: string;
   options?: DevToolOption[];
   sample?: string;
@@ -29,6 +29,63 @@ export interface DevToolDef {
 }
 
 export const DEV_TOOLS: DevToolDef[] = [
+  {
+    slug: 'robots-txt-generator',
+    name: 'Robots.txt Generator',
+    icon: '🤖',
+    description: 'Generate a valid robots.txt file to control search-engine crawling, with allow/block rules and your sitemap. Free, in your browser.',
+    lead: 'Choose what crawlers can access, add your sitemap, and copy a ready-to-use robots.txt, built in your browser.',
+    widget: 'robots',
+    added: '2026-11-30',
+    how: 'A robots.txt file sits at the root of your site and tells search-engine crawlers which paths they may or may not crawl. It is a plain-text file of User-agent and Disallow lines, plus an optional Sitemap reference. This generator builds a valid file from simple choices: allow everything, block everything, or list specific paths to disallow, and adds your sitemap URL and an optional crawl-delay. It writes correct syntax so you do not have to remember the format, and it runs entirely in your browser.',
+    note: 'robots.txt controls crawling, not indexing: a disallowed page can still appear in search results if other sites link to it, because Google just will not crawl its content. To keep a page out of the index entirely, use a noindex meta tag (and allow crawling so Google can see it). Always place robots.txt at your domain root, example.com/robots.txt, it is ignored anywhere else.',
+    faqs: [
+      { q: 'What is a robots.txt file?', a: 'A plain-text file at your site root that tells search-engine crawlers which URLs they may crawl. It uses User-agent lines to target crawlers and Disallow lines to block paths, and can point to your sitemap. It is the first thing most crawlers check.' },
+      { q: 'Where do I put robots.txt?', a: 'At the very root of your domain, so it is reachable at example.com/robots.txt. It only applies to the host it sits on, and crawlers ignore it anywhere else (like a subfolder).' },
+      { q: 'Does robots.txt stop a page being indexed?', a: 'No. It stops crawling, not indexing. A blocked page can still show up in results (without a description) if other pages link to it. To remove a page from the index, use a noindex meta tag and let crawlers reach it.' },
+      { q: 'What does Disallow: / do?', a: 'It blocks crawlers from the entire site. Disallow: (empty) or omitting it allows everything. You can block specific areas with lines like Disallow: /admin/ or Disallow: /*.pdf$.' },
+      { q: 'Should I add my sitemap to robots.txt?', a: 'Yes, it is good practice. A Sitemap: line pointing to your sitemap.xml helps crawlers discover all your pages, and this generator adds it for you.' },
+    ],
+    keywords: ['robots.txt generator', 'robots txt generator', 'create robots.txt', 'robots.txt file', 'disallow robots.txt', 'robots.txt sitemap'],
+  },
+  {
+    slug: 'htaccess-redirect-generator',
+    name: '.htaccess Redirect Generator',
+    icon: '↪️',
+    description: 'Generate Apache .htaccess 301/302 redirects, force HTTPS and www or non-www, with correct RewriteRule syntax. In your browser.',
+    lead: 'Add old-to-new URL redirects, force HTTPS and a www preference, and copy ready-to-paste .htaccess rules.',
+    widget: 'htaccess',
+    added: '2026-11-30',
+    how: 'On Apache and LiteSpeed servers (common on shared hosting), the .htaccess file configures URL rewriting and redirects. This generator writes the mod_rewrite rules for you: 301 (permanent) or 302 (temporary) redirects from old paths to new URLs, a force-HTTPS rule, and a www or non-www canonicalisation rule. It escapes the path characters that need it and outputs valid RewriteRule and RewriteCond lines you can paste straight into your .htaccess. It all runs in your browser.',
+    note: 'Use 301 for permanent moves, so search engines pass ranking to the new URL, and 302 only for temporary ones. Order matters in .htaccess: put HTTPS and host canonicalisation rules before page redirects. Back up your existing .htaccess before editing, a single syntax error can take a site offline with a 500 error, and mod_rewrite must be enabled on the server.',
+    faqs: [
+      { q: 'What is the difference between a 301 and a 302 redirect?', a: 'A 301 is permanent: it tells browsers and search engines the URL has moved for good, and it passes ranking signals to the new URL. A 302 is temporary and does not transfer ranking. Use 301 for permanent moves and 302 only when the change is short-lived.' },
+      { q: 'How do I redirect an old page to a new one in .htaccess?', a: 'Add a RewriteRule, for example RewriteRule ^old-page/?$ /new-page [L,R=301]. This generator builds these lines from simple old-to-new inputs so the regex and flags are correct.' },
+      { q: 'How do I force HTTPS with .htaccess?', a: 'Use a RewriteCond %{HTTPS} off followed by a RewriteRule that redirects to the https:// version. Toggle the Force HTTPS option here and it adds the correct block.' },
+      { q: 'Where does the .htaccess file go?', a: 'In the root directory of your site (or a subfolder to scope rules to it). It only works on Apache or LiteSpeed servers with mod_rewrite enabled, which covers most shared hosting.' },
+      { q: 'Is it safe to edit .htaccess?', a: 'Edit carefully and back up first, a syntax error causes a 500 Internal Server Error for the whole site. Add rules in the right order (canonicalisation before page redirects) and test after deploying.' },
+    ],
+    keywords: ['htaccess redirect generator', '301 redirect htaccess', 'htaccess generator', 'force https htaccess', 'htaccess rewrite rule', 'apache redirect'],
+  },
+  {
+    slug: 'html-entity-encoder-decoder',
+    name: 'HTML Entity Encoder / Decoder',
+    icon: '🔣',
+    description: 'Encode text to HTML entities (&amp;, &lt;, &gt;) or decode entities back to characters. Handles named and numeric entities. In your browser.',
+    lead: 'Encode special characters to safe HTML entities, or decode entities back to text, instantly and in your browser.',
+    widget: 'htmlentity',
+    added: '2026-11-30',
+    how: 'HTML gives special meaning to a few characters, &, <, >, " and \', so to show them as literal text (or to stop them breaking your markup) you replace them with entities like &amp;, &lt; and &gt;. This tool encodes those characters to entities, with an option to encode every non-ASCII character to a numeric entity (&#...;) for maximum compatibility, and decodes entities (named and numeric) back to their characters. It is handy for pasting code into HTML, escaping user content, and reading encoded strings. It runs entirely in your browser.',
+    note: 'Encoding is not security on its own, but escaping user-supplied text before inserting it into HTML is the core defence against cross-site scripting (XSS). The five characters &, <, >, " and \' cover most cases; encoding all non-ASCII additionally guards against encoding-mismatch issues. Decoding is the reverse, useful for reading entity-laden markup or data.',
+    faqs: [
+      { q: 'What are HTML entities?', a: 'Entities are codes that represent characters which have special meaning in HTML or cannot be typed directly, such as &amp; for &, &lt; for <, &gt; for >, and numeric forms like &#169; for ©. They let you display those characters as text without breaking the markup.' },
+      { q: 'Why do I need to encode & < and >?', a: 'Because the browser interprets them as markup: < starts a tag, & starts an entity. To show them literally, or to safely insert untrusted text into a page, you encode them to &lt;, &gt; and &amp;. This prevents broken layout and cross-site scripting.' },
+      { q: 'What is the difference between named and numeric entities?', a: 'Named entities use words (&copy;, &mdash;); numeric entities use the character\'s code point (&#169;, &#8212;) and can represent any character. Numeric entities are more universal; named ones are more readable. This tool decodes both.' },
+      { q: 'Does encoding HTML entities prevent XSS?', a: 'Encoding user-supplied text before putting it in HTML is the primary defence against cross-site scripting, because it stops injected < and & from being treated as markup. It is necessary but should be part of a broader security approach, not the only measure.' },
+      { q: 'Is my text uploaded?', a: 'No. Encoding and decoding happen in your browser; nothing you paste is sent to a server.' },
+    ],
+    keywords: ['html entity encoder', 'html entity decoder', 'encode html entities', 'html escape', 'ampersand lt gt', 'html special characters'],
+  },
   {
     slug: 'meta-tag-generator',
     name: 'Meta Tag Generator',

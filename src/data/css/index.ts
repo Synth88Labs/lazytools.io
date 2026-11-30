@@ -12,7 +12,9 @@ export type CssWidget =
   | 'clip-path'
   | 'transform'
   | 'animation'
-  | 'loader';
+  | 'loader'
+  | 'button'
+  | 'scrollbar';
 
 export interface CssToolDef {
   slug: string;
@@ -247,5 +249,43 @@ export const CSS_TOOLS: CssToolDef[] = [
       { q: 'Is anything uploaded?', a: 'No. The HTML and CSS are generated in your browser and never sent to a server.' },
     ],
     keywords: ['css loader generator', 'css spinner generator', 'loading spinner css', 'css loading animation', 'pure css spinner', 'css loader'],
+  },
+  {
+    slug: 'css-button-generator',
+    name: 'CSS Button Generator',
+    icon: '🔘',
+    description: 'Design a CSS button, colours, padding, radius, shadow and hover, with a live preview and copyable code. In your browser.',
+    lead: 'Style a button by eye, background, text colour, padding, radius and shadow, and copy the CSS with a hover state included.',
+    widget: 'button',
+    added: '2026-11-30',
+    how: 'A good button is just a few CSS properties working together: a background and text colour, comfortable padding, a border-radius, a readable font size, and a subtle hover and active state for feedback. This generator exposes each as a control, previews a real button live, and writes the full CSS, including a hover brightness shift and an active press effect, so your button feels responsive. The output is clean, framework-free CSS you can paste anywhere, generated in your browser.',
+    note: 'Keep buttons accessible: maintain enough colour contrast between the text and background (aim for a 4.5:1 ratio), and do not rely on colour alone to signal state. The generated hover and active states give the tactile feedback users expect. Pad generously, cramped buttons are hard to tap on touch screens, where 44px of height is a good minimum.',
+    faqs: [
+      { q: 'How do I style a button in CSS?', a: 'Set a background, a text colour, padding (vertical and horizontal), a border-radius, remove the default border, and add cursor: pointer. Then add :hover and :active styles for feedback. This generator builds all of that and shows a live preview.' },
+      { q: 'How do I add a hover effect to a button?', a: 'Add a :hover rule that changes the appearance, this tool uses filter: brightness() to subtly lighten on hover, plus an :active rule that nudges the button down when pressed. Both are included in the copied CSS.' },
+      { q: 'How do I make a button accessible?', a: 'Ensure the text has at least a 4.5:1 contrast ratio against the background, make the tap target large enough (around 44px tall), and keep visible focus and hover states. Do not use colour alone to convey meaning.' },
+      { q: 'Does the generated CSS need a framework?', a: 'No. It is plain, standalone CSS that works in any project, no Tailwind, Bootstrap or build step required. Apply the .button class to a <button> element.' },
+      { q: 'Is my design uploaded?', a: 'No. The CSS is generated in your browser and never sent to a server.' },
+    ],
+    keywords: ['css button generator', 'button generator', 'css button maker', 'html button css', 'css button styles', 'button hover css'],
+  },
+  {
+    slug: 'css-scrollbar-generator',
+    name: 'CSS Scrollbar Generator',
+    icon: '📜',
+    description: 'Style a custom scrollbar with CSS, width, track and thumb colours, radius, with a live preview and cross-browser code. In your browser.',
+    lead: 'Design a custom scrollbar, width, track and thumb colours, radius, and copy the cross-browser CSS. The preview scrolls live.',
+    widget: 'scrollbar',
+    added: '2026-11-30',
+    how: 'Browsers let you restyle scrollbars with CSS. This generator produces both syntaxes: the ::-webkit-scrollbar pseudo-elements used by Chrome, Edge and Safari (for the scrollbar width, track and thumb colours and radius), and the standard scrollbar-width and scrollbar-color properties used by Firefox. You adjust the width and colours, scroll a live preview to see the result, and copy CSS that works across browsers. Everything runs in your browser.',
+    note: 'Custom scrollbars are scoped to an element (a scrollable container), not forced on the whole page, which is the considerate approach. Keep enough contrast so the thumb is visible and the scrollbar still reads as a scrollbar, over-styling can hurt usability. The ::-webkit- rules are ignored by Firefox and vice versa, so including both covers every modern browser.',
+    faqs: [
+      { q: 'How do I style a scrollbar with CSS?', a: 'For Chrome, Edge and Safari, use the ::-webkit-scrollbar, ::-webkit-scrollbar-track and ::-webkit-scrollbar-thumb pseudo-elements to set the width and colours. For Firefox, use scrollbar-width and scrollbar-color. This generator writes both so your scrollbar looks right everywhere.' },
+      { q: 'Does custom scrollbar CSS work in Firefox?', a: 'Firefox does not support the ::-webkit- pseudo-elements but does support the standard scrollbar-width and scrollbar-color properties. The generated code includes both, so Firefox uses its properties and Chromium/Safari use theirs.' },
+      { q: 'Should I apply the scrollbar style to the whole page or one element?', a: 'Scoping it to a specific scrollable container (via a class) is usually best, so you restyle only where it helps and leave the browser default elsewhere. The generated CSS targets a .scroll-area class you apply to that element.' },
+      { q: 'Can I make the scrollbar thinner?', a: 'Yes, set a smaller width in the ::-webkit-scrollbar rule and use scrollbar-width: thin for Firefox. The generator has a width slider that controls both.' },
+      { q: 'Is anything uploaded?', a: 'No. The CSS is generated in your browser.' },
+    ],
+    keywords: ['css scrollbar generator', 'custom scrollbar css', 'style scrollbar css', 'webkit scrollbar', 'scrollbar color css', 'css scrollbar styling'],
   },
 ];

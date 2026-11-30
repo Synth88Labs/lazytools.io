@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-label="A CSS button broken down into background, padding, border-radius, no border, cursor pointer, and a hover state.">
+  <defs>
+    <style>
+      .h { font: 800 44px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #0f172a; }
+      .lab { font: 700 24px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #1e3a8a; }
+      .note { font: 600 22px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #475569; }
+      .code { font: 700 24px Consolas,Menlo,monospace; fill: #e2e8f0; }
+      .cm { font: 700 24px Consolas,Menlo,monospace; fill: #7ef0c0; }
+      .foot { font: 600 26px Consolas,Menlo,monospace; fill: #ffffff; }
+      .btn { font: 700 28px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" fill="#f8fafc"/>
+  <text x="600" y="58" text-anchor="middle" class="h">Anatomy of a CSS button</text>
+
+  <!-- preview buttons -->
+  <g>
+    <rect x="120" y="110" width="220" height="74" rx="12" fill="#1d87f1"/>
+    <text x="230" y="157" text-anchor="middle" class="btn">Click me</text>
+    <text x="230" y="214" text-anchor="middle" class="note">default</text>
+
+    <rect x="400" y="110" width="220" height="74" rx="12" fill="#1565c0"/>
+    <text x="510" y="155" text-anchor="middle" class="btn">Click me</text>
+    <text x="510" y="214" text-anchor="middle" class="note">:hover (brighter / darker)</text>
+  </g>
+
+  <!-- code block -->
+  <g transform="translate(120 260)">
+    <rect x="0" y="0" width="960" height="280" rx="16" fill="#0f172a"/>
+    <text x="36" y="52" class="code">background: #1d87f1;   <tspan class="cm"># fill colour</tspan></text>
+    <text x="36" y="92" class="code">color: #ffffff;        <tspan class="cm"># text colour</tspan></text>
+    <text x="36" y="132" class="code">padding: 12px 24px;    <tspan class="cm"># breathing room</tspan></text>
+    <text x="36" y="172" class="code">border: none;          <tspan class="cm"># drop the default</tspan></text>
+    <text x="36" y="212" class="code">border-radius: 10px;   <tspan class="cm"># round corners</tspan></text>
+    <text x="36" y="252" class="code">cursor: pointer;       <tspan class="cm"># hand cursor</tspan></text>
+  </g>
+
+  <rect x="320" y="600" width="560" height="52" rx="14" fill="#1e3a8a"/>
+  <text x="600" y="635" text-anchor="middle" class="foot">lazytools.io/css/css-button-generator</text>
+</svg>

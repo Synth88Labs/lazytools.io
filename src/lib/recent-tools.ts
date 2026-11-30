@@ -16,6 +16,9 @@ import { TEST_TOOLS } from '../data/tests/index';
 import { LINK_TOOLS } from '../data/links/index';
 import { DEV_TOOLS } from '../data/dev/index';
 import { PRODUCTIVITY_TOOLS } from '../data/productivity/index';
+import { GEN_TOOLS } from '../data/generate/index';
+import { IMAGE_TOOLS } from '../data/image/index';
+import { TEXT_TOOLS } from '../data/text/index';
 
 export interface RecentTool {
   icon: string;
@@ -52,6 +55,9 @@ const SOURCES: Source[] = [
   // Big existing categories: only tools that carry their own `added` date show here.
   { tools: DEV_TOOLS, prefix: 'dev', tag: 'Developer Tools', added: '2000-01-01', explicitOnly: true },
   { tools: PRODUCTIVITY_TOOLS, prefix: 'productivity', tag: 'Productivity', added: '2000-01-01', explicitOnly: true },
+  { tools: GEN_TOOLS, prefix: 'generate', tag: 'Generators', added: '2000-01-01', explicitOnly: true },
+  { tools: IMAGE_TOOLS, prefix: 'image', tag: 'Image Tools', added: '2000-01-01', explicitOnly: true },
+  { tools: TEXT_TOOLS, prefix: 'text', tag: 'Text Tools', added: '2000-01-01', explicitOnly: true },
 ];
 
 export function recentTools(limit = 10): RecentTool[] {
