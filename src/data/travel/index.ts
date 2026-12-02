@@ -164,7 +164,7 @@ export const TRAVEL_TOOLS: TravelToolDef[] = [
   },
   {
     slug: 'time-zone-converter',
-    name: 'Time Zone Converter',
+    name: 'Travel Time Zone Converter',
     icon: '🕒',
     widget: 'timezone',
     description: 'Convert a time between UTC offsets and see whether it lands on the previous, same or next day, for scheduling calls and travel. In your browser.',

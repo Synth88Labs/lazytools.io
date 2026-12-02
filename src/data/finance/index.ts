@@ -37,7 +37,7 @@ export const FIN_TOOLS: FinanceToolDef[] = [
   },
   {
     slug: 'compound-interest-calculator',
-    name: 'Compound Interest Calculator',
+    name: 'Savings Compound Interest Calculator',
     icon: '📈',
     widget: 'compound',
     description: 'See how savings and investments grow with compound interest and regular monthly contributions, future value, interest earned and a growth chart. Free, in-browser.',

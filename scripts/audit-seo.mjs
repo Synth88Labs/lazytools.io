@@ -66,13 +66,21 @@ function toSitePath(file) {
 
 // quick, template-stable extractors (self-generated Astro output is consistent) ──
 const pick = (re, s) => { const m = re.exec(s); return m ? m[1].trim() : ''; };
+// Quote-aware tag matcher: a tag ends at the first `>` that is NOT inside a quoted
+// attribute value. Astro emits descriptions with raw `<`/`>` in them (e.g.
+// "data:<mime>", "P(X<x)"), so a naive `<meta[^>]*>` would terminate early and the
+// attribute would look missing. This builds `<name ...attrs...>` respecting quotes.
+const tagMatcher = (name) => new RegExp(`<${name}(?:[^>"']|"[^"]*"|'[^']*')*>`, 'i');
 const attrOf = (html, tagRe, attr) => {
   const m = tagRe.exec(html);
   if (!m) return '';
-  const a = new RegExp(`${attr}\\s*=\\s*["']([^"']*)["']`, 'i').exec(m[0]);
-  return a ? a[1].trim() : '';
+  const a = new RegExp(`${attr}\\s*=\\s*("[^"]*"|'[^']*')`, 'i').exec(m[0]);
+  return a ? a[1].slice(1, -1).trim() : '';
 };
-const decode = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&#x27;/g, "'");
+const decode = (s) => s
+  .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+  .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+  .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
 const pages = [];
 for (const file of htmlFiles) {
@@ -80,14 +88,23 @@ for (const file of htmlFiles) {
   const sitePath = toSitePath(file);
   const head = (/<head[\s\S]*?<\/head>/i.exec(html) || [html])[0];
 
+  // Quote-aware tag collection (values may contain raw `<`/`>`).
+  const metaTags = head.match(/<meta(?:[^>"']|"[^"]*"|'[^']*')*>/gi) || [];
+  const linkTags = head.match(/<link(?:[^>"']|"[^"]*"|'[^']*')*>/gi) || [];
+  const getAttr = (tag, attr) => { const a = new RegExp(`${attr}\\s*=\\s*("[^"]*"|'[^']*')`, 'i').exec(tag); return a ? a[1].slice(1, -1).trim() : ''; };
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const metaBy = (key, val) => metaTags.find((t) => new RegExp(`${key}\\s*=\\s*["']${esc(val)}["']`, 'i').test(t)) || '';
+  const metaContent = (key, val) => { const t = metaBy(key, val); return t ? getAttr(t, 'content') : ''; };
+
   const title = decode(pick(/<title[^>]*>([\s\S]*?)<\/title>/i, head));
-  const metaDesc = attrOf(head, /<meta[^>]*name=["']description["'][^>]*>/i, 'content');
-  const canonical = attrOf(head, /<link[^>]*rel=["']canonical["'][^>]*>/i, 'href');
-  const robots = attrOf(head, /<meta[^>]*name=["']robots["'][^>]*>/i, 'content').toLowerCase();
-  const viewport = /<meta[^>]*name=["']viewport["']/i.test(head);
-  const lang = attrOf(html, /<html[^>]*>/i, 'lang');
-  const ogImage = attrOf(head, /<meta[^>]*property=["']og:image["'][^>]*>/i, 'content');
-  const ogTitle = /<meta[^>]*property=["']og:title["']/i.test(head);
+  const metaDesc = decode(metaContent('name', 'description'));
+  const robots = metaContent('name', 'robots').toLowerCase();
+  const viewport = !!metaBy('name', 'viewport');
+  const ogImage = metaContent('property', 'og:image');
+  const ogTitle = !!metaBy('property', 'og:title');
+  const canonicalTag = linkTags.find((t) => /rel\s*=\s*["']canonical["']/i.test(t)) || '';
+  const canonical = canonicalTag ? getAttr(canonicalTag, 'href') : '';
+  const lang = attrOf(html, tagMatcher('html'), 'lang');
   const h1Count = (html.match(/<h1[\s>]/gi) || []).length;
 
   // JSON-LD @type(s)

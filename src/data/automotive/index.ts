@@ -242,7 +242,7 @@ export const AUTO_TOOLS: AutoToolDef[] = [
   },
   {
     slug: 'fuel-cost-calculator',
-    name: 'Fuel Cost Calculator',
+    name: 'Car Fuel Cost Calculator',
     icon: '⛽',
     widget: 'fuelcost',
     description: 'Calculate the fuel cost of a trip from the distance, your vehicle\'s fuel economy and the fuel price, in mpg or L/100km, any currency. In your browser.',

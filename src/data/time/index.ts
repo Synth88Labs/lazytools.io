@@ -35,7 +35,7 @@ export const TIME_TOOLS: TimeToolDef[] = [
   },
   {
     slug: 'age-calculator',
-    name: 'Age Calculator',
+    name: 'Exact Age Calculator',
     icon: '🎂',
     description:
       'Calculate exact age from a date of birth, years, months and days, plus total days lived and days until the next birthday. Client-side and private.',

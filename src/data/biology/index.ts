@@ -158,7 +158,7 @@ export const BIO_TOOLS: BioTool[] = [
   },
   {
     slug: 'molarity-calculator',
-    name: 'Molarity Calculator',
+    name: 'Solution Molarity Calculator',
     icon: '⚗️',
     cluster: 'lab',
     widget: 'calc',

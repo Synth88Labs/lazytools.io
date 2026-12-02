@@ -1,20 +1,20 @@
 {
   "date": "2026-12-02",
-  "score": 98,
+  "score": 100,
   "grade": "A",
   "totalPages": 1408,
   "tools": 1130,
   "counts": {
     "critical": 0,
-    "high": 8,
-    "medium": 4,
-    "low": 89
+    "high": 0,
+    "medium": 0,
+    "low": 0
   },
   "toolsWithLd": 1130,
   "faqCoverage": 1396,
-  "dupTitles": 7,
-  "dupDescs": 1,
-  "brokenLinkTargets": 1,
+  "dupTitles": 0,
+  "dupDescs": 0,
+  "brokenLinkTargets": 0,
   "infra": {
     "robots.txt": {
       "ok": true,
@@ -26,7 +26,7 @@
     },
     "llms.txt": {
       "ok": true,
-      "size": 196160
+      "size": 196169
     }
   }
 }

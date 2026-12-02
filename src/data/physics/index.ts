@@ -651,7 +651,7 @@ PHYS_TOOLS.push(
   },
   {
     slug: 'series-parallel-resistor-calculator',
-    name: 'Series & Parallel Resistor Calculator',
+    name: 'Resistor Network Calculator',
     icon: '🔗',
     widget: 'resistornet',
     netKind: 'resistor',
@@ -675,7 +675,7 @@ PHYS_TOOLS.push(
   },
   {
     slug: 'capacitor-calculator',
-    name: 'Series & Parallel Capacitor Calculator',
+    name: 'Capacitor Network Calculator',
     icon: '🔋',
     widget: 'resistornet',
     netKind: 'capacitor',

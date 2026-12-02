@@ -19,7 +19,7 @@ export const PET_TOOLS: PetToolDef[] = [
     name: 'Dog Age Calculator (Dog Years to Human Years)',
     icon: '🐕',
     widget: 'dogage',
-    description: 'Convert your dog\'s age to human years, using both the 2020 epigenetic (DNA-methylation) formula and the traditional size-based guideline. The "multiply by 7" rule is a myth. In your browser.',
+    description: 'Convert your dog\'s age to human years, using the 2020 epigenetic (DNA-methylation) formula and the traditional size-based guideline. The "multiply by 7" rule is a myth. In your browser.',
     lead: 'Enter your dog\'s age to see it in human years, with the modern epigenetic-clock estimate and the traditional size-based one side by side.',
     how: 'Dogs don\'t age at a steady 7-to-1 ratio: they mature very quickly in the first two years, then slow down. The tool shows two estimates. The epigenetic formula from a 2020 study, human age = 16 × ln(dog age) + 31, was derived by comparing DNA methylation ("molecular ageing") in dogs and humans. The traditional estimate counts the first year as about 15 human years, the second as about 9 more (≈ 24), then adds a per-year amount that grows with the dog\'s size, since larger breeds age faster.',
     note: 'Both are population-level estimates, not a clinical measurement of your individual dog. The epigenetic study was based on Labradors; the size-based per-year increments after age two are a common convention rather than an official standard. Bigger dogs generally have shorter lifespans, which is why they "age" faster in the size-based view.',

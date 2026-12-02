@@ -50,7 +50,7 @@ function toHtml(md: string): string {
   return out.join('\n');
 }
 
-const SAMPLE = `# Markdown Editor\n\nType **Markdown** on the left, see the *preview* on the right.\n\n- Lists\n- With \`inline code\`\n- And [links](https://lazytools.io)\n\n> Blockquotes work too.\n\n\`\`\`\ncode blocks render monospaced\n\`\`\``;
+const SAMPLE = `## Markdown Editor\n\nType **Markdown** on the left, see the *preview* on the right.\n\n- Lists\n- With \`inline code\`\n- And [links](https://lazytools.io)\n\n> Blockquotes work too.\n\n\`\`\`\ncode blocks render monospaced\n\`\`\``;
 
 export default function MarkdownEditorTool() {
   const [md, setMd] = useState(SAMPLE);
