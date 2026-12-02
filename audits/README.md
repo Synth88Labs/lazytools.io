@@ -24,3 +24,20 @@ GitHub Actions (`.github/workflows/audit.yml`). Full spec:
 Two bots: **Auditor** (`scripts/audit-ux.mjs`) tests the live tools; **Fixer**
 (`scripts/audit-fix.mjs`) applies safe fixes and files the rest as
 recommendations. The Auditor re-tests fixed tools the next day to confirm.
+
+## `seo/` — site-wide SEO & GEO audit
+
+A separate, **whole-site** static audit (`scripts/audit-seo.mjs`, run weekly by
+`.github/workflows/seo-audit.yml`, or locally with `npm run audit:seo` after a
+build). Where the UX bots test 10 live tools a day for *functionality*, this pass
+scans **every** built page in `dist/` for SEO/GEO defects:
+
+- unique `<title>` + meta description (exact-duplicate detection = thin-content signal),
+  self-canonical, single `<h1>`, viewport, `lang`, no accidental `noindex`, `og:image`;
+- JSON-LD structured-data coverage and FAQPage/HowTo (GEO / AI-answer) coverage;
+- broken **internal** links (resolved against `dist/`);
+- `robots.txt` / `sitemap.xml` / `llms.txt` presence.
+
+Output: `seo/<date>.md`, `seo/latest.md` (stable link), `seo/summary.json`
+(scorecard). It is a **reporting** tool, not a build gate — it never fails CI or
+changes source.

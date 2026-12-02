@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-02",
+  "score": 98,
+  "grade": "A",
+  "totalPages": 1408,
+  "tools": 1130,
+  "counts": {
+    "critical": 0,
+    "high": 8,
+    "medium": 4,
+    "low": 89
+  },
+  "toolsWithLd": 1130,
+  "faqCoverage": 1396,
+  "dupTitles": 7,
+  "dupDescs": 1,
+  "brokenLinkTargets": 1,
+  "infra": {
+    "robots.txt": {
+      "ok": true,
+      "size": 1015
+    },
+    "sitemap.xml": {
+      "ok": true,
+      "size": 212
+    },
+    "llms.txt": {
+      "ok": true,
+      "size": 196160
+    }
+  }
+}
