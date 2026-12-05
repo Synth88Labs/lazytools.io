@@ -51596,15 +51596,6 @@
   "updated": "2026-12-05",
   "runs": [
     {
-      "date": "2026-09-04",
-      "tools": 10,
-      "avg": 100,
-      "issues": 0,
-      "opened": 0,
-      "resolved": 0,
-      "challenged": 0
-    },
-    {
       "date": "2026-09-05",
       "tools": 10,
       "avg": 100,
@@ -52398,6 +52389,15 @@
     },
     {
       "date": "2026-12-04",
+      "tools": 10,
+      "avg": 100,
+      "issues": 0,
+      "opened": 0,
+      "resolved": 0,
+      "challenged": 0
+    },
+    {
+      "date": "2026-12-05",
       "tools": 10,
       "avg": 100,
       "issues": 0,
@@ -54011,7 +54011,7 @@
       },
       {
         "date": "2026-12-05",
-        "auditor": 3.3,
+        "auditor": 5,
         "fixer": 4
       }
     ],
@@ -54108,7 +54108,7 @@
       },
       {
         "week": "2026-W49",
-        "auditor": 4.4,
+        "auditor": 4.7,
         "fixer": 4.1,
         "days": 6
       }
@@ -54138,8 +54138,8 @@
         "lastAvg": 100
       },
       "score": {
-        "daily": 3.3,
-        "weekly": 4.4
+        "daily": 5,
+        "weekly": 4.7
       }
     },
     "fixer": {
