@@ -51593,7 +51593,7 @@
       "resolvedOn": "2026-11-30"
     }
   },
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "runs": [
     {
       "date": "2026-09-19",
@@ -53485,11 +53485,6 @@
   "scores": {
     "daily": [
       {
-        "date": "2026-08-23",
-        "auditor": 5,
-        "fixer": 4
-      },
-      {
         "date": "2026-08-24",
         "auditor": 5,
         "fixer": 5
@@ -54083,6 +54078,11 @@
         "date": "2026-12-20",
         "auditor": 4.3,
         "fixer": 4
+      },
+      {
+        "date": "2026-12-21",
+        "auditor": 3.3,
+        "fixer": 4
       }
     ],
     "weekly": [
@@ -54193,6 +54193,12 @@
         "auditor": 4.6,
         "fixer": 4,
         "days": 7
+      },
+      {
+        "week": "2026-W52",
+        "auditor": 3.3,
+        "fixer": 4,
+        "days": 1
       }
     ]
   },
@@ -54220,8 +54226,8 @@
         "lastAvg": 55
       },
       "score": {
-        "daily": 4.3,
-        "weekly": 4.6
+        "daily": 3.3,
+        "weekly": 3.3
       }
     },
     "fixer": {
